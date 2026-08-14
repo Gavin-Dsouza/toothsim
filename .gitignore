@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Generated pipeline output (large binary artifacts) — regenerate, don't commit
+data/output/stages/**/*.stl
+data/output/stages/**/*.obj
+data/output/renders/**/*.png
+data/output/renders/**/*.mp4
+data/output/manifest.json
+
+# Real dental scan data (personal, identifiable) — never commit
+data/current/*
+data/target/*
+data/synthetic_target/*
+
+# Keep folder structure
+!data/output/stages/.gitkeep
+!data/output/renders/.gitkeep
+!data/current/.gitkeep
+!data/target/.gitkeep
+!data/synthetic_target/.gitkeep
+
+.DS_Store

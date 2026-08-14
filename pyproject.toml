@@ -1,0 +1,27 @@
+[project]
+name = "toothsim"
+version = "0.1.0"
+description = "Week-by-week orthodontic tooth progression simulator"
+requires-python = ">=3.9"
+dependencies = [
+    "trimesh>=4.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "rtree>=1.0",
+    "networkx>=3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+collision = [
+    "python-fcl>=0.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
